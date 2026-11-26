@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163/albertod12-ops/funniest-excuse-skipping-meeting-v3/rank.svg)](https://make.fun/bounty/u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163)
 [![reward](https://make.fun/badge/u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163/albertod12-ops/funniest-excuse-skipping-meeting-v3/reward.svg)](https://make.fun/bounty/u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163)
 
-A single-line excuse for skipping a pointless work meeting: the notes were already written before it started.
+One line, one excuse: the meeting notes were finished before the meeting began, so staying home just lets them be right.
 
 ## Run it
 
