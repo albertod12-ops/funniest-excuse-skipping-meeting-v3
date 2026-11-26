@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write a single meeting-skipping excuse (max 200 characters) to /output/entry.txt with file mode 0644. The meeting notes were already written before the meeting started."""
+"""Write a single meeting-skipping excuse (max 200 characters) to /output/entry.txt with file mode 0644. The meeting notes were already written before the meeting started. One line, no trailing newline, every run."""
 
 import os
 
